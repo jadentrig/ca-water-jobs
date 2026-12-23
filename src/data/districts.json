@@ -1,0 +1,683 @@
+{
+  "title": "California Water District Careers Directory - verified dataset",
+  "generated_on": "2026-12-22",
+  "verification_method": "Each URL checked on 2026-12-22 with curl (HTTP status + page title/agency name) and/or the web fetch tool; search results used to corroborate. Job listings themselves change daily and are not stored here.",
+  "counts": {
+    "districts_and_utilities": 41,
+    "aggregators_listed": 8,
+    "aggregators_active": 7
+  },
+  "districts": [
+    {
+      "name": "Palmdale Water District",
+      "type": "Public water agency",
+      "region": "Antelope Valley / High Desert",
+      "careers_url": "https://www.palmdalewater.org/about-pwd/employment/",
+      "apply_portal": "https://www.governmentjobs.com/careers/palmdalewater",
+      "typical_entry_roles": [
+        "Service Worker I/II",
+        "Advanced Water Treatment Operator I/II/III",
+        "Laboratory Analyst I/II"
+      ],
+      "verification": "HTTP 200 on both pages; PWD employment page links to the GovernmentJobs portal",
+      "verified_on": "2026-12-22",
+      "notes": "Home district for Jaden-Zarek. Recent bulletins seen in search: Service Worker I/II, Advanced Water Treatment Operator I/II/III (opened 12/03/2026), Laboratory Analyst I/II."
+    },
+    {
+      "name": "Antelope Valley-East Kern Water Agency (AVEK)",
+      "type": "Public water agency",
+      "region": "Antelope Valley / High Desert",
+      "careers_url": "https://www.avek.org/current-job-opening",
+      "apply_portal": "https://www.avek.org/current-job-opening",
+      "typical_entry_roles": [
+        "Operator - Water Bank Facility",
+        "Treatment / distribution operator",
+        "Maintenance worker"
+      ],
+      "verification": "HTTP 200; page title 'Current Job Opening - Antelope Valley-East Kern Water Agency'",
+      "verified_on": "2026-12-22",
+      "notes": "On 2026-12-22 the page said: 'There are currently no job opportunities available at this time.' A past posting titled 'Operator - Water Bank Facility' appears in search results."
+    },
+    {
+      "name": "Quartz Hill Water District",
+      "type": "Public water agency",
+      "region": "Antelope Valley / High Desert",
+      "careers_url": "https://www.qhwd.org/employment-opportunities",
+      "apply_portal": "https://www.qhwd.org/employment-opportunities",
+      "typical_entry_roles": [
+        "Utility worker",
+        "Field / maintenance worker"
+      ],
+      "verification": "HTTP 200; page title 'Employment Opportunities - Quartz Hill Water District'",
+      "verified_on": "2026-12-22",
+      "notes": "Small district; openings posted only when vacant."
+    },
+    {
+      "name": "Mojave Water Agency",
+      "type": "Public water agency",
+      "region": "Antelope Valley / High Desert (Victorville / High Desert)",
+      "careers_url": "https://www.governmentjobs.com/careers/mojavewater",
+      "apply_portal": "https://www.governmentjobs.com/careers/mojavewater",
+      "typical_entry_roles": [
+        "Water resources specialist",
+        "Field technician",
+        "Administrative assistant"
+      ],
+      "verification": "HTTP 200; page title 'Job Opportunities | Mojave Water Agency Careers'",
+      "verified_on": "2026-12-22",
+      "notes": "Wholesaler/groundwater agency, so fewer operator roles than retail districts."
+    },
+    {
+      "name": "Hi-Desert Water District",
+      "type": "Public water agency",
+      "region": "Antelope Valley / High Desert (Yucca Valley / Morongo Basin)",
+      "careers_url": "https://www.hdwd.com/274/Careers",
+      "apply_portal": "https://www.hdwd.com/274/Careers",
+      "typical_entry_roles": [
+        "Field service technician",
+        "Maintenance worker",
+        "Customer service representative"
+      ],
+      "verification": "HTTP 200; page title 'Careers | Hi-Desert Water District, CA'",
+      "verified_on": "2026-12-22",
+      "notes": "Applications accepted only for posted positions (per district employment application)."
+    },
+    {
+      "name": "Joshua Basin Water District",
+      "type": "Public water agency",
+      "region": "Antelope Valley / High Desert (Joshua Tree)",
+      "careers_url": "https://www.jbwd.com/employment-information",
+      "apply_portal": "https://www.jbwd.com/employment-information",
+      "typical_entry_roles": [
+        "Maintenance Worker I/II/III",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; page title 'Employment Information - Joshua Basin Water District'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Los Angeles Department of Water and Power (LADWP)",
+      "type": "Public water agency",
+      "region": "LA County",
+      "careers_url": "https://www.ladwp.com/who-we-are/careers",
+      "apply_portal": "https://www.governmentjobs.com/careers/lacity",
+      "typical_entry_roles": [
+        "Water Utility Worker",
+        "Maintenance and Construction Helper",
+        "Water Utility Operator",
+        "Water Treatment Operator"
+      ],
+      "verification": "HTTP 200; 'Skilled Craft - Water' classifications page lists Water Utility Worker, Maintenance and Construction Helper, Water Utility Operator, Water Treatment Operator",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Los Angeles County Waterworks Districts (LA County Public Works)",
+      "type": "Public water agency",
+      "region": "LA County / Antelope Valley",
+      "careers_url": "https://pw.lacounty.gov/explore-public-works/careers/",
+      "apply_portal": "https://www.governmentjobs.com/careers/lacounty",
+      "typical_entry_roles": [
+        "Water Service Helper I",
+        "Water Service Worker",
+        "Waterworks mechanic"
+      ],
+      "verification": "HTTP 200 on Public Works careers page; Waterworks Districts page resolves to pw.lacounty.gov; County portal HTTP 200. Search shows LA County bulletins for Water Service Helper I and Senior Water Service Worker.",
+      "verified_on": "2026-12-22",
+      "notes": "Waterworks Districts are run by LA County Public Works; filter County jobs by Public Works / 'water'."
+    },
+    {
+      "name": "Metropolitan Water District of Southern California (MWD)",
+      "type": "Public water agency",
+      "region": "LA County (regional wholesaler)",
+      "careers_url": "https://www.join-mwdh2o.com/",
+      "apply_portal": "https://www.join-mwdh2o.com/",
+      "typical_entry_roles": [
+        "Treatment plant operator",
+        "Maintenance / trades assistant",
+        "Engineering technician"
+      ],
+      "verification": "HTTP 200; page content names Metropolitan Water District of Southern California; mwdh2o.com/careers also HTTP 200",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Santa Clarita Valley Water Agency (SCV Water)",
+      "type": "Public water agency",
+      "region": "LA County (Santa Clarita)",
+      "careers_url": "https://www.governmentjobs.com/careers/scvwater",
+      "apply_portal": "https://www.governmentjobs.com/careers/scvwater",
+      "typical_entry_roles": [
+        "Water Systems Technician I",
+        "Water treatment operator",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; page title 'Job Opportunities | Santa Clarita Valley Water Agency Employment'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Long Beach Utilities",
+      "type": "Public water agency",
+      "region": "LA County (Long Beach)",
+      "careers_url": "https://www.lbutilities.org/about-us/employment",
+      "apply_portal": "https://www.governmentjobs.com/careers/longbeach",
+      "typical_entry_roles": [
+        "Water utility worker",
+        "Water operations",
+        "Internships (paid, incl. Water Operations)"
+      ],
+      "verification": "Official LBU employment page read via web fetch (direct curl got 403); it says all vacant positions are listed through the City of Long Beach Jobs website (GovernmentJobs longbeach portal, HTTP 200).",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "West Basin Municipal Water District",
+      "type": "Public water agency",
+      "region": "LA County (Carson / South Bay)",
+      "careers_url": "https://www.westbasinca.gov/about-west-basin/careers",
+      "apply_portal": "https://www.governmentjobs.com/careers/westbasin",
+      "typical_entry_roles": [
+        "Operator",
+        "Maintenance technician",
+        "Internships"
+      ],
+      "verification": "Careers page read via web fetch (curl got 403); it says open positions are posted on GovernmentJobs; GovernmentJobs westbasin portal HTTP 200",
+      "verified_on": "2026-12-22",
+      "notes": "Wholesaler / recycled water agency."
+    },
+    {
+      "name": "Three Valleys Municipal Water District",
+      "type": "Public water agency",
+      "region": "LA County (Claremont / Pomona area)",
+      "careers_url": "https://www.threevalleys.com/career-opportunities",
+      "apply_portal": "https://www.threevalleys.com/career-opportunities",
+      "typical_entry_roles": [
+        "Operator",
+        "Maintenance"
+      ],
+      "verification": "HTTP 200; page title 'Three Valleys Municipal Water District - Career Opportunities'",
+      "verified_on": "2026-12-22",
+      "notes": "Wholesaler."
+    },
+    {
+      "name": "Las Virgenes Municipal Water District",
+      "type": "Public water agency",
+      "region": "LA County (Calabasas / Westlake Village)",
+      "careers_url": "https://www.governmentjobs.com/careers/lvmwd",
+      "apply_portal": "https://www.governmentjobs.com/careers/lvmwd",
+      "typical_entry_roles": [
+        "Utility worker",
+        "Operator",
+        "Electrician"
+      ],
+      "verification": "HTTP 200; page title 'LVMWD Job Opportunities | Las Virgenes Municipal Water District'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Golden State Water Company",
+      "type": "Investor-owned utility",
+      "region": "Statewide investor-owned (LA County, Orange County, etc.)",
+      "careers_url": "https://www.gswater.com/career-opportunities",
+      "apply_portal": "https://www.gswater.com/career-opportunities",
+      "typical_entry_roles": [
+        "Water Supply Operator",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; page title 'Career Opportunities - Golden State Water Company'",
+      "verified_on": "2026-12-22",
+      "notes": "Investor-owned utility (not a public district). Search showed a Water Supply Operator III posting in San Dimas."
+    },
+    {
+      "name": "San Gabriel Valley Water Company",
+      "type": "Investor-owned utility",
+      "region": "LA County (San Gabriel Valley)",
+      "careers_url": "https://www.sgvwater.com/careers",
+      "apply_portal": "https://www.sgvwater.com/careers",
+      "typical_entry_roles": [
+        "Water Distribution Operator I",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; page title 'Careers | SGV Water Company'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Watermark Utilities (formerly California Water Service Group) / Cal Water",
+      "type": "Investor-owned utility",
+      "region": "Statewide investor-owned",
+      "careers_url": "https://www.watermarkutilities.com/careers",
+      "apply_portal": "https://calwatergroup.wd5.myworkdayjobs.com/CWSG",
+      "typical_entry_roles": [
+        "Utility worker",
+        "Water distribution operator"
+      ],
+      "verification": "calwater.com homepage links to the Workday portal; calwatergroup.com/careers redirects to watermarkutilities.com/careers (HTTP 200), which says 'Watermark Utilities, formerly California Water Service Group'. Workday portal returned HTTP 429 to curl (rate-limited), so link it but recheck before launch.",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Eastern Municipal Water District (EMWD)",
+      "type": "Public water agency",
+      "region": "Inland Empire (Perris / Riverside County)",
+      "careers_url": "https://www.emwd.org/careers",
+      "apply_portal": "https://www.emwd.org/careers",
+      "typical_entry_roles": [
+        "Maintenance Trades Assistant",
+        "Operator",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; page title 'Career Opportunities | Eastern Municipal Water District - EMWD'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Western Municipal Water District",
+      "type": "Public water agency",
+      "region": "Inland Empire (Riverside)",
+      "careers_url": "https://westernwaterca.gov/347/Human-Resources",
+      "apply_portal": "https://www.governmentjobs.com/careers/wmwd",
+      "typical_entry_roles": [
+        "Operator",
+        "Utility worker",
+        "Maintenance"
+      ],
+      "verification": "Official HR/Career Opportunities page https://westernwaterca.gov/347/Human-Resources HTTP 200 (wmwd.com redirects there); westernwaterca.gov homepage links to https://www.governmentjobs.com/careers/wmwd (HTTP 200)",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Inland Empire Utilities Agency (IEUA)",
+      "type": "Public water agency",
+      "region": "Inland Empire (Chino)",
+      "careers_url": "https://www.ieua.org/job-opportunities/",
+      "apply_portal": "https://www.governmentjobs.com/careers/ieua",
+      "typical_entry_roles": [
+        "Mechanic I-III",
+        "Operator",
+        "Maintenance"
+      ],
+      "verification": "HTTP 200; page title 'Job Opportunities | IEUA'",
+      "verified_on": "2026-12-22",
+      "notes": "Primarily a wastewater/recycled-water and wholesale agency."
+    },
+    {
+      "name": "Coachella Valley Water District",
+      "type": "Public water agency",
+      "region": "Inland Empire / Desert (Coachella Valley)",
+      "careers_url": "https://www.cvwd.org/careers",
+      "apply_portal": "https://www.governmentjobs.com/careers/cvwd",
+      "typical_entry_roles": [
+        "Operations crew",
+        "Utility worker",
+        "Operator"
+      ],
+      "verification": "HTTP 200; page title 'Careers and Job Openings | Coachella Valley Water District - Official Website'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Irvine Ranch Water District (IRWD)",
+      "type": "Public water agency",
+      "region": "Orange County",
+      "careers_url": "https://www.irwd.com/about-us/careers/",
+      "apply_portal": "https://www.governmentjobs.com/careers/irwd",
+      "typical_entry_roles": [
+        "Operator",
+        "Utility worker",
+        "Maintenance"
+      ],
+      "verification": "HTTP 200; page title 'Careers at Irvine Ranch Water District | IRWD'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Orange County Water District (OCWD)",
+      "type": "Public water agency",
+      "region": "Orange County (Fountain Valley)",
+      "careers_url": "https://www.ocwd.com/careers/",
+      "apply_portal": "https://www.governmentjobs.com/careers/ocwd",
+      "typical_entry_roles": [
+        "Operator",
+        "Laboratory analyst",
+        "Maintenance"
+      ],
+      "verification": "HTTP 200; page title 'Careers | OCWD'",
+      "verified_on": "2026-12-22",
+      "notes": "Groundwater replenishment agency."
+    },
+    {
+      "name": "Municipal Water District of Orange County (MWDOC)",
+      "type": "Public water agency",
+      "region": "Orange County",
+      "careers_url": "https://www.mwdoc.com/opportunities/careers/",
+      "apply_portal": "https://www.governmentjobs.com/careers/mwdoc",
+      "typical_entry_roles": [
+        "Administrative / program roles",
+        "Technician"
+      ],
+      "verification": "HTTP 200; page title 'Careers | MWDOC 2026'",
+      "verified_on": "2026-12-22",
+      "notes": "Wholesaler; fewer field operator roles."
+    },
+    {
+      "name": "Santa Margarita Water District",
+      "type": "Public water agency",
+      "region": "Orange County (Rancho Santa Margarita)",
+      "careers_url": "https://www.smwd.com/616/Ready-Set-Apply",
+      "apply_portal": "https://www.governmentjobs.com/careers/smwdca",
+      "typical_entry_roles": [
+        "Utility Operator (Valve, Hydrants)",
+        "Operator",
+        "Maintenance"
+      ],
+      "verification": "HTTP 200; page title 'Ready? Set. Apply. | Santa Margarita Water District, CA'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "San Diego County Water Authority",
+      "type": "Public water agency",
+      "region": "San Diego",
+      "careers_url": "https://www.sdcwa.org/careers/",
+      "apply_portal": "https://www.governmentjobs.com/careers/sdcwa",
+      "typical_entry_roles": [
+        "Operator",
+        "Maintenance technician",
+        "Technician"
+      ],
+      "verification": "HTTP 200 on sdcwa.org/careers ('Careers - San Diego County Water Authority'); GovernmentJobs sdcwa portal HTTP 200 and names the Water Authority",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "City of San Diego Public Utilities Department",
+      "type": "Public water agency",
+      "region": "San Diego",
+      "careers_url": "https://www.sandiego.gov/public-utilities/hiring",
+      "apply_portal": "https://www.governmentjobs.com/careers/sandiego",
+      "typical_entry_roles": [
+        "Water utility worker",
+        "Water treatment operator",
+        "Plant technician"
+      ],
+      "verification": "HTTP 200; page title 'Join Our Team | City of San Diego Official Website'; content names Public Utilities",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Helix Water District",
+      "type": "Public water agency",
+      "region": "San Diego (La Mesa)",
+      "careers_url": "https://www.governmentjobs.com/careers/helixwater",
+      "apply_portal": "https://www.governmentjobs.com/careers/helixwater",
+      "typical_entry_roles": [
+        "Utility Crew Member I/II/III",
+        "Operator"
+      ],
+      "verification": "HTTP 200; page title 'Job Opportunities | Helix Water District'. District site hwd.com returned 403 to curl.",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Otay Water District",
+      "type": "Public water agency",
+      "region": "San Diego (Spring Valley)",
+      "careers_url": "https://www.governmentjobs.com/careers/otay",
+      "apply_portal": "https://www.governmentjobs.com/careers/otay",
+      "typical_entry_roles": [
+        "Utility worker",
+        "Operator"
+      ],
+      "verification": "HTTP 200; GovernmentJobs portal slug 'otay'; search results tie it to Otay Water District bulletins",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Sweetwater Authority",
+      "type": "Public water agency",
+      "region": "San Diego (Chula Vista)",
+      "careers_url": "https://www.governmentjobs.com/careers/sweetwater",
+      "apply_portal": "https://www.governmentjobs.com/careers/sweetwater",
+      "typical_entry_roles": [
+        "Operator",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; page title 'Job Opportunities | Sweetwater Authority Careers'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Padre Dam Municipal Water District",
+      "type": "Public water agency",
+      "region": "San Diego (Santee)",
+      "careers_url": "https://www.padredam.org/career",
+      "apply_portal": "https://www.governmentjobs.com/careers/padredam",
+      "typical_entry_roles": [
+        "Utility worker",
+        "Operator"
+      ],
+      "verification": "HTTP 200; page title 'Employment Information | Padre Dam Municipal Water District, CA'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Rancho California Water District",
+      "type": "Public water agency",
+      "region": "Inland Empire / San Diego County line (Temecula)",
+      "careers_url": "https://ranchowater.com/340/Job-Opportunities",
+      "apply_portal": "https://www.governmentjobs.com/careers/ranchowater",
+      "typical_entry_roles": [
+        "Construction Inspector I/II",
+        "Operator",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; ranchowater.com/careers redirects to /340/Job-Opportunities",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "East Bay Municipal Utility District (EBMUD)",
+      "type": "Public water agency",
+      "region": "Bay Area / NorCal",
+      "careers_url": "https://www.ebmud.com/jobs",
+      "apply_portal": "https://www.governmentjobs.com/careers/ebmud",
+      "typical_entry_roles": [
+        "Utility worker",
+        "Operator",
+        "Maintenance"
+      ],
+      "verification": "HTTP 200; page title 'Jobs :: East Bay Municipal Utility District'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "San Francisco Public Utilities Commission (SFPUC)",
+      "type": "Public water agency",
+      "region": "Bay Area / NorCal",
+      "careers_url": "https://www.sfpuc.gov/about-us/careers-sfpuc",
+      "apply_portal": "https://careers.sf.gov/",
+      "typical_entry_roles": [
+        "Utility specialist",
+        "Utility worker",
+        "Operator"
+      ],
+      "verification": "HTTP 200; page title 'Careers at the SFPUC'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Contra Costa Water District",
+      "type": "Public water agency",
+      "region": "Bay Area / NorCal",
+      "careers_url": "https://www.governmentjobs.com/careers/ccwater",
+      "apply_portal": "https://www.governmentjobs.com/careers/ccwater",
+      "typical_entry_roles": [
+        "Operator",
+        "Utility worker"
+      ],
+      "verification": "GovernmentJobs ccwater portal HTTP 200; page title 'Contra Costa Water District Open Career Opportunities'. District site ccwater.com/employment showed a Cloudflare challenge to curl and 403 to fetch.",
+      "verified_on": "2026-12-22",
+      "notes": "Link the GovernmentJobs portal rather than ccwater.com/employment."
+    },
+    {
+      "name": "Valley Water (Santa Clara Valley Water District)",
+      "type": "Public water agency",
+      "region": "Bay Area / NorCal (San Jose)",
+      "careers_url": "https://www.valleywater.org/careers-job-openings",
+      "apply_portal": "https://www.governmentjobs.com/careers/scvwd",
+      "typical_entry_roles": [
+        "Water Plant Operator",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; page contains 'Careers & Job Openings' and 'Current job openings'; GovernmentJobs scvwd portal HTTP 200 and names Valley Water",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Alameda County Water District",
+      "type": "Public water agency",
+      "region": "Bay Area / NorCal (Fremont)",
+      "careers_url": "https://www.acwd.org/9/Job-Seekers",
+      "apply_portal": "https://www.governmentjobs.com/careers/acwd",
+      "typical_entry_roles": [
+        "Utility worker",
+        "Operator"
+      ],
+      "verification": "Official page https://www.acwd.org/9/Job-Seekers HTTP 200, title 'Job Seekers | Alameda County Water District - Official Website'; GovernmentJobs acwd portal HTTP 200 and carries ACWD bulletins per search results",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Marin Water (Marin Municipal Water District)",
+      "type": "Public water agency",
+      "region": "Bay Area / NorCal",
+      "careers_url": "https://marinwater.org/about-us/employment/",
+      "apply_portal": "https://www.governmentjobs.com/careers/marinwater",
+      "typical_entry_roles": [
+        "Assistant Utility Maintenance Worker",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; page title 'Employment - Marin Water'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "Kern County Water Agency",
+      "type": "Public water agency",
+      "region": "Central Valley (Bakersfield)",
+      "careers_url": "https://kcwa.attract.neogov.com/",
+      "apply_portal": "https://www.governmentjobs.com/careers/kcwa",
+      "typical_entry_roles": [
+        "Laboratory Analyst",
+        "Operator",
+        "Technician"
+      ],
+      "verification": "HTTP 200; page title 'Kern County Water Agency Careers | Recruitment Home'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    },
+    {
+      "name": "City of Fresno (Water Division)",
+      "type": "Public water agency",
+      "region": "Central Valley",
+      "careers_url": "https://www.governmentjobs.com/careers/cityoffresno",
+      "apply_portal": "https://www.governmentjobs.com/careers/cityoffresno",
+      "typical_entry_roles": [
+        "Water operator",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200; page title 'Job Opportunities | City of Fresno Careers Homepage'",
+      "verified_on": "2026-12-22",
+      "notes": "City department, not a district; filter by water."
+    },
+    {
+      "name": "Sacramento County Department of Water Resources",
+      "type": "Public water agency",
+      "region": "Central Valley / NorCal (Sacramento)",
+      "careers_url": "https://waterresources.saccounty.gov/us/en/job-openings.html",
+      "apply_portal": "https://waterresources.saccounty.gov/us/en/job-openings.html",
+      "typical_entry_roles": [
+        "Water System Operator",
+        "Utility worker"
+      ],
+      "verification": "HTTP 200 (redirected from /content/dwr/us/en/job-openings.html); page heading 'Water Resources', title 'Job Openings'",
+      "verified_on": "2026-12-22",
+      "notes": ""
+    }
+  ],
+  "aggregators": [
+    {
+      "name": "GovernmentJobs.com (NEOGOV)",
+      "url": "https://www.governmentjobs.com/",
+      "scope": "Most CA public agencies' applicant portals; search 'water operator' + CA",
+      "verification": "HTTP 200",
+      "status": "active"
+    },
+    {
+      "name": "CWEA Job Board (California water and wastewater jobs)",
+      "url": "https://jobs.cwea.org/",
+      "scope": "California water & wastewater jobs",
+      "verification": "Search results show it live with postings dated Nov 2026; direct curl/fetch got 403 (bot protection), so recheck in a browser before launch",
+      "status": "active (per search index)"
+    },
+    {
+      "name": "ACWA Job Board (Association of California Water Agencies)",
+      "url": "https://www.acwa.com/job-board/",
+      "scope": "California water agency jobs",
+      "verification": "HTTP 200; title 'Job Postings - ACWA'",
+      "status": "active"
+    },
+    {
+      "name": "AWWA Career Center",
+      "url": "https://careercenter.awwa.org/",
+      "scope": "North America-wide water jobs (national AWWA)",
+      "verification": "Read via web fetch; page shows live job listings",
+      "status": "active"
+    },
+    {
+      "name": "Water District Jobs",
+      "url": "https://www.waterdistrictjobs.com/",
+      "scope": "Water & wastewater jobs, strong California coverage",
+      "verification": "HTTP 200; title confirms 'The Career Resource for Water and Wastewater Professionals'",
+      "status": "active"
+    },
+    {
+      "name": "SDWaterWorks (San Diego Region Water Careers)",
+      "url": "https://www.sandiegowaterworks.org/",
+      "scope": "San Diego region water careers",
+      "verification": "HTTP 200",
+      "status": "active (regional)"
+    },
+    {
+      "name": "WaterWisePro Water Industry Jobs",
+      "url": "https://waterwisepro.com/jobs-1",
+      "scope": "Training company's job page",
+      "verification": "HTTP 200; page mostly invites employers to post jobs",
+      "status": "minor"
+    },
+    {
+      "name": "BC Water Jobs",
+      "url": "https://www.bcwaterjobs.com/",
+      "scope": "Formerly a major water job board",
+      "verification": "URL now redirects (HTTP 200) to brownandcaldwell.com/bcwn-bcwj-transition/, which says BC Water Jobs closed after 24 years (sunset Oct 16, 2026)",
+      "status": "CLOSED - do not list as active"
+    }
+  ],
+  "excluded_or_unverified": [
+    {
+      "name": "Central Basin Municipal Water District",
+      "reason": "No careers page found; search shows a General Manager recruitment handled by emailed resume to hrdepartment. Site returned 403 to curl."
+    },
+    {
+      "name": "CA-NV AWWA 'Career Connection' page",
+      "reason": "Page is a call for instructors / section staff openings, not a job-seeker board. Use AWWA Career Center instead."
+    },
+    {
+      "name": "Upper San Gabriel Valley Municipal Water District",
+      "reason": "No official careers page surfaced in search."
+    }
+  ]
+}
