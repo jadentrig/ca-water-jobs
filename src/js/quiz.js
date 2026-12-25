@@ -1,3 +1,5 @@
+import { shuffleQuizQuestions } from "./quiz-shuffle.js";
+
 const BASE = "/ca-water-jobs";
 const STORE = "cwj_quiz_scores_v1";
 
@@ -91,7 +93,7 @@ function startQuiz() {
     document.getElementById("quiz-stage").innerHTML = "<p class='flag'>No questions are available for that drill yet.</p>";
     return;
   }
-  state.questions = weightedPick(pool, count);
+  state.questions = shuffleQuizQuestions(weightedPick(pool, count));
   state.index = 0;
   state.correct = 0;
   state.answers = [];
@@ -116,7 +118,7 @@ function renderQuestion() {
     <p class="kicker">${question.examLabel || state.exam} · ${question.category}</p>
     <p class="small">Question ${state.index + 1} of ${state.questions.length}${state.mode === "full" ? ` · <span id="quiz-timer">Time left: ${state.remaining}s</span>` : ""}</p>
     <h2>${question.prompt}</h2>
-    <div>${question.choices.map((choice, i) => `<button class="quiz-option" data-choice="${i}">${choice}</button>`).join("")}</div>
+    <div>${question.choices.map((choice, i) => `<button class="quiz-option" data-choice="${i}"><strong>${"ABCD"[i]}.</strong> ${choice}</button>`).join("")}</div>
     <div id="quiz-explain"></div>
   `;
   stage.querySelectorAll("[data-choice]").forEach((button) => {

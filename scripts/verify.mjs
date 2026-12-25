@@ -2,6 +2,7 @@ import { readFile, access } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { AFFILIATES_ENABLED, SITE } from "../src/data/config.js";
+import { shuffleQuestion, shuffleQuizQuestions } from "../src/js/quiz-shuffle.js";
 import {
   poundsPerDay,
   circleArea,
@@ -60,6 +61,50 @@ assert(quiz.length >= 60, `expected at least 60 quiz questions, got ${quiz.lengt
 for (const exam of ["D1", "D2", "T1", "T2"]) {
   assert(quiz.some((q) => q.exams.includes(exam)), `quiz missing ${exam} questions`);
 }
+
+const answerCounts = [0, 0, 0, 0];
+for (const question of quiz) {
+  assert(question.choices.length === 4, `${question.id} should have 4 choices`);
+  assert(question.answer >= 0 && question.answer < 4, `${question.id} has an invalid answer index`);
+  answerCounts[question.answer] += 1;
+}
+const minCount = Math.min(...answerCounts);
+const maxCount = Math.max(...answerCounts);
+assert(maxCount - minCount <= 1, `stored answers are unbalanced: ${answerCounts.join(",")}`);
+assert(answerCounts[0] < quiz.length / 2, "stored answers are still clustered on A");
+
+const lockedSample = shuffleQuestion({
+  id: "lock-check",
+  choices: ["Alpha", "Beta", "All of the above", "None of the above"],
+  answer: 0,
+});
+assert(lockedSample.choices.includes("All of the above"), "All of the above missing after shuffle");
+assert(lockedSample.choices.at(-2) === "All of the above" || lockedSample.choices.at(-1) === "All of the above", "All of the above left the final pair");
+assert(lockedSample.choices.at(-1) === "None of the above", "None of the above must stay last");
+assert(lockedSample.choices[lockedSample.answer] === "Alpha", "locked shuffle lost the correct choice");
+
+const shuffledCounts = [0, 0, 0, 0];
+let graded = 0;
+for (let run = 0; run < 300; run += 1) {
+  const drawn = shuffleQuizQuestions(quiz);
+  for (const question of drawn) {
+    const original = quiz.find((item) => item.id === question.id);
+    const originalCorrect = original.choices[original.answer];
+    assert(question.choices[question.answer] === originalCorrect, `${question.id} shuffle broke the correct choice`);
+    shuffledCounts[question.answer] += 1;
+    const right = question.answer;
+    const wrong = (question.answer + 1) % 4;
+    assert(question.choices[right] === originalCorrect, "right choice should grade correct");
+    assert(question.choices[wrong] !== originalCorrect, "wrong choice should grade incorrect");
+    graded += 1;
+  }
+}
+const shuffledTotal = shuffledCounts.reduce((sum, value) => sum + value, 0);
+for (const [index, count] of shuffledCounts.entries()) {
+  const share = count / shuffledTotal;
+  assert(share > 0.22 && share < 0.28, `shuffled answer ${"ABCD"[index]} share ${share.toFixed(3)} is not even: ${shuffledCounts.join(",")}`);
+}
+assert(graded === 300 * quiz.length, "expected full-bank shuffle grading checks");
 
 const urls = JSON.parse(await readFile(path.join(out, "urls.json"), "utf8"));
 for (const url of urls) {
@@ -120,4 +165,6 @@ console.log("  detention 500000 gal / 50000 gal/hr =", detentionHoursFromGph(500
 console.log("  100 ft × 0.433 =", psiFromHead(100));
 console.log("  cylinder 20 ft × 16 ft gallons =", cylinderVolume(20, 16).gallons);
 console.log("  CT 1.2 × 30 =", ctValue(1.2, 30));
+console.log("Stored quiz answer positions A/B/C/D:", answerCounts.join("/"));
+console.log("Shuffled quiz answer positions A/B/C/D:", shuffledCounts.join("/"));
 console.log(`Verified math, ${districts.districts.length} agencies, ${quiz.length} quiz questions, and ${urls.length} pages`);

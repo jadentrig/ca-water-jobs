@@ -1,67 +1,1227 @@
 [
-  {"id":"d-dis-1","exams":["D1","D2"],"category":"Disinfection","weight":4,"math":false,"prompt":"A distribution operator finds the chlorine residual dropped after a long detention time in a storage tank. What is the most direct first check?","choices":["Confirm the residual with a calibrated field test and review recent dosage","Increase fluoride feed","Close all hydrants on the zone","Lower tank overflow elevation"],"answer":0,"explanation":"Residual is a measured value. Confirm the test, then compare dosage, demand, and detention before changing other processes."},
-  {"id":"d-dis-2","exams":["D1","D2"],"category":"Disinfection","weight":4,"math":true,"prompt":"Chlorine demand is 0.8 mg/L and the target residual is 0.4 mg/L. What dose should be applied?","choices":["0.4 mg/L","0.8 mg/L","1.2 mg/L","2.0 mg/L"],"answer":2,"explanation":"Dose = demand + residual = 0.8 + 0.4 = 1.2 mg/L."},
-  {"id":"d-dis-3","exams":["D1","D2"],"category":"Disinfection","weight":4,"math":true,"prompt":"Using lbs/day = MGD × 8.34 × mg/L, how many pounds of chlorine are needed for 2.0 MGD at 1.5 mg/L?","choices":["8.34 lb/day","16.68 lb/day","25.02 lb/day","30.00 lb/day"],"answer":2,"explanation":"2.0 × 8.34 × 1.5 = 25.02 lb/day."},
-  {"id":"d-dis-4","exams":["D2"],"category":"Disinfection","weight":4,"math":true,"prompt":"A plant needs 25.02 lb/day of chlorine. If 12.5% hypochlorite is used, about how many pounds of hypochlorite are needed?","choices":["3.13 lb/day","25.02 lb/day","50.04 lb/day","200.16 lb/day"],"answer":3,"explanation":"Divide by decimal strength: 25.02 ÷ 0.125 = 200.16 lb/day."},
-  {"id":"d-dis-5","exams":["D1","D2"],"category":"Disinfection","weight":4,"math":true,"prompt":"A residual of 1.2 mg/L is held for 30 minutes. What is CT?","choices":["12 mg·min/L","25.2 mg·min/L","36 mg·min/L","41.2 mg·min/L"],"answer":2,"explanation":"CT = C × T = 1.2 × 30 = 36 mg·min/L."},
-  {"id":"d-dis-6","exams":["D1","D2"],"category":"Disinfection","weight":3,"math":false,"prompt":"Why is a free chlorine residual preferred in many distribution systems?","choices":["It raises pH to 10","It provides ongoing protection against contamination after treatment","It replaces the need for coliform sampling","It softens hard water"],"answer":1,"explanation":"A residual is meant to remain in the pipes and storage so the water stays protected after it leaves the plant."},
-  {"id":"d-dis-7","exams":["D2"],"category":"Disinfection","weight":4,"math":false,"prompt":"Breakpoint chlorination is reached when:","choices":["All chlorine demand has been met and a free residual begins to rise","The water turns cloudy","Fluoride residual equals chlorine residual","Detention time falls below 5 minutes"],"answer":0,"explanation":"After demand is satisfied, additional chlorine appears as free residual. That point is the breakpoint."},
-  {"id":"d-hyd-1","exams":["D1","D2"],"category":"Distribution System Design / Hydraulics","weight":4,"math":true,"prompt":"A pipe has area 0.785 ft² and velocity 2.0 ft/sec. Using Q = A × V, what is flow?","choices":["0.393 ft³/sec","1.57 ft³/sec","2.785 ft³/sec","7.48 ft³/sec"],"answer":1,"explanation":"Q = 0.785 × 2.0 = 1.57 ft³/sec."},
-  {"id":"d-hyd-2","exams":["D1","D2"],"category":"Distribution System Design / Hydraulics","weight":4,"math":true,"prompt":"Using 0.433 psi per foot, what pressure is produced by 100 ft of water head?","choices":["23.1 psi","43.3 psi","62.4 psi","100 psi"],"answer":1,"explanation":"PSI = Head × 0.433 = 100 × 0.433 = 43.3 psi. The official sheet rounds this factor to 0.43."},
-  {"id":"d-hyd-3","exams":["D1","D2"],"category":"Distribution System Design / Hydraulics","weight":4,"math":true,"prompt":"A gauge reads 50 psi. Using 2.31 ft per psi, what is the equivalent head?","choices":["21.6 ft","50 ft","115.5 ft","231 ft"],"answer":2,"explanation":"Head = psi × 2.31 = 50 × 2.31 = 115.5 ft."},
-  {"id":"d-hyd-4","exams":["D1","D2"],"category":"Distribution System Design / Hydraulics","weight":4,"math":true,"prompt":"A tank holds 500,000 gallons and outflow is 50,000 gal/hr. What is detention time?","choices":["1 hour","5 hours","10 hours","24 hours"],"answer":2,"explanation":"DT = Volume ÷ Flow = 500,000 ÷ 50,000 = 10 hours."},
-  {"id":"d-hyd-5","exams":["D1","D2"],"category":"Distribution System Design / Hydraulics","weight":3,"math":false,"prompt":"Water hammer is most often caused by:","choices":["Slow valve closure","Sudden change in flow velocity","High chlorine residual","Low turbidity"],"answer":1,"explanation":"A rapid start, stop, or valve movement changes velocity quickly and sends a pressure wave through the pipe."},
-  {"id":"d-hyd-6","exams":["D2"],"category":"Distribution System Design / Hydraulics","weight":4,"math":true,"prompt":"1 MGD is closest to which flow?","choices":["144 gpm","694 gpm","1,000 gpm","7.48 gpm"],"answer":1,"explanation":"The SWRCB equivalents list 1 MGD = 694 gpm = 1.547 ft³/sec."},
-  {"id":"d-hyd-7","exams":["D1","D2"],"category":"Distribution System Design / Hydraulics","weight":3,"math":false,"prompt":"In a gravity system, pressure at a service is mainly set by:","choices":["The color of the tank","The elevation difference between the water surface and the service","The brand of hydrant","The fluoride dose"],"answer":1,"explanation":"Static pressure comes from head, the vertical distance between the free water surface and the point of use."},
-  {"id":"d-eq-1","exams":["D1","D2"],"category":"Equipment Operation / Maintenance / Inspections","weight":4,"math":false,"prompt":"A centrifugal pump is noisy and flow has dropped. Which cause should be checked first?","choices":["Cavitation or a clogged suction","High fluoride residual","A closed sample tap at the lab","The tank paint color"],"answer":0,"explanation":"Noise plus lost flow often points to suction problems, air, or cavitation. Inspect the suction side before changing unrelated processes."},
-  {"id":"d-eq-2","exams":["D1","D2"],"category":"Equipment Operation / Maintenance / Inspections","weight":4,"math":false,"prompt":"Why should a hydrant be opened and closed slowly?","choices":["To avoid water hammer and main damage","To raise chlorine residual","To calibrate the meter","To dry the valve box"],"answer":0,"explanation":"Fast hydrant operation can slam the system and damage mains, services, and the hydrant itself."},
-  {"id":"d-eq-3","exams":["D1","D2"],"category":"Equipment Operation / Maintenance / Inspections","weight":4,"math":false,"prompt":"A valve box is full of dirt and the valve cannot be reached. What is the right maintenance action?","choices":["Leave it until the next main break","Clean the box and confirm the valve can be operated","Pour chlorine into the box","Pave over the box"],"answer":1,"explanation":"Isolation valves must stay accessible and operable for shutdowns and emergencies."},
-  {"id":"d-eq-4","exams":["D2"],"category":"Equipment Operation / Maintenance / Inspections","weight":4,"math":false,"prompt":"A storage tank inspection finds a torn vent screen. Why does that matter?","choices":["It can let insects, birds, or debris enter the tank","It increases fluoride residual","It lowers pipe C-factor immediately","It stops the altitude valve"],"answer":0,"explanation":"Vents and overflows need intact screens so the stored water stays protected."},
-  {"id":"d-eq-5","exams":["D1","D2"],"category":"Equipment Operation / Maintenance / Inspections","weight":3,"math":false,"prompt":"Before entering a vault, the first safety step is to:","choices":["Test the atmosphere and follow confined-space rules","Start the nearby pump","Open every hydrant","Add extra chlorine"],"answer":0,"explanation":"Vaults can hold hazardous atmospheres. Test and follow confined-space procedures before entry."},
-  {"id":"d-eq-6","exams":["D1"],"category":"Equipment Operation / Maintenance / Inspections","weight":4,"math":false,"prompt":"A meter reads zero while customers report water use. What should be checked?","choices":["Whether the meter is stuck, bypassed, or valved off","The fluoride saturator","The lab incubator temperature","The tank logo"],"answer":0,"explanation":"A dead meter with live demand usually means the meter, register, or isolation valves need inspection."},
-  {"id":"d-reg-1","exams":["D1","D2"],"category":"Drinking Water Regulations / Management / Safety","weight":3,"math":false,"prompt":"Passing a D1 exam by itself means the person is:","choices":["Fully certified as a D1 operator","Eligible to apply for certification if other certification rules are met","Allowed to skip coliform sampling","The chief operator of any system"],"answer":1,"explanation":"The SWRCB treats exam passage and certification as separate steps. Certification still requires the official application."},
-  {"id":"d-reg-2","exams":["D1","D2"],"category":"Drinking Water Regulations / Management / Safety","weight":3,"math":false,"prompt":"The minimum exam qualification listed for D1 is:","choices":["A valid D2 certificate","High school diploma or GED, or an accepted substitute","Five years as a T5 operator","A PE license"],"answer":1,"explanation":"Official D1 exam qualifications start with a high school diploma or GED, with listed substitutes."},
-  {"id":"d-reg-3","exams":["D2"],"category":"Drinking Water Regulations / Management / Safety","weight":3,"math":false,"prompt":"Besides a diploma or GED, D2 exam eligibility also requires:","choices":["One specialized 36-hour course in water supply principles","A valid D5 certificate","Four years of T5 experience","A commercial pilot license"],"answer":0,"explanation":"The official D2 exam table requires the diploma/GED and one specialized training course in water supply principles."},
-  {"id":"d-reg-4","exams":["D1","D2"],"category":"Drinking Water Regulations / Management / Safety","weight":3,"math":false,"prompt":"A cross-connection is a concern because it can:","choices":["Let non-potable water enter the drinking water system","Increase tank paint life","Replace the need for residual","Lower static head to zero in every zone"],"answer":0,"explanation":"Backflow through a cross-connection can contaminate potable water. Backflow prevention and surveys address that risk."},
-  {"id":"d-reg-5","exams":["D1","D2"],"category":"Drinking Water Regulations / Management / Safety","weight":3,"math":false,"prompt":"If a main break may have contaminated a line, a common public-health step is to:","choices":["Ignore sampling and restore full pressure immediately","Isolate, repair, disinfect, flush, and follow the system's notice and sampling rules","Add fluoride only","Close the office"],"answer":1,"explanation":"Contamination events follow isolation, repair, disinfection, flushing, and the required notices and samples."},
-  {"id":"d-main-1","exams":["D1","D2"],"category":"Water Mains and Piping","weight":4,"math":false,"prompt":"New or repaired mains are typically disinfected and flushed before they are returned to service so that:","choices":["The pipe can be bacteriologically cleared according to the utility's procedures","The C-factor becomes zero","Customers receive unchlorinated water","The pipe diameter increases"],"answer":0,"explanation":"Disinfection and flushing, followed by required sampling, protect water quality before the main goes back online."},
-  {"id":"d-main-2","exams":["D1","D2"],"category":"Water Mains and Piping","weight":4,"math":true,"prompt":"A cylindrical tank is 20 ft in diameter and 16 ft deep. Using V = 0.785 × D² × H, what is the volume in cubic feet?","choices":["251.2 ft³","5,024 ft³","7,480 ft³","16,000 ft³"],"answer":1,"explanation":"0.785 × 400 × 16 = 5,024 ft³."},
-  {"id":"d-main-3","exams":["D1","D2"],"category":"Water Mains and Piping","weight":4,"math":true,"prompt":"How many gallons are in 10 cubic feet of water?","choices":["7.48 gal","10 gal","74.8 gal","748 gal"],"answer":2,"explanation":"1 ft³ = 7.48 gal, so 10 × 7.48 = 74.8 gal."},
-  {"id":"d-main-4","exams":["D1","D2"],"category":"Water Mains and Piping","weight":4,"math":false,"prompt":"Thrust blocks or restrained joints are used at bends and tees because:","choices":["Internal pressure creates unbalanced forces that can separate joints","They raise chlorine residual","They replace valves","They soften water"],"answer":0,"explanation":"Pressure acting on fittings creates thrust. Restraint or blocking keeps the joint from moving."},
-  {"id":"d-main-5","exams":["D2"],"category":"Water Mains and Piping","weight":4,"math":false,"prompt":"Tuberculation inside an older iron main mainly reduces capacity by:","choices":["Increasing the C-factor","Reducing the inside diameter and raising friction","Removing all chlorine demand","Eliminating the need for flushing"],"answer":1,"explanation":"Deposits roughen and narrow the pipe, which increases head loss and can shelter water-quality problems."},
-  {"id":"d-main-6","exams":["D1"],"category":"Water Mains and Piping","weight":4,"math":false,"prompt":"The safest way to locate a buried valve before excavation is to:","choices":["Use maps, valve records, and locating tools, then pot-hole as required","Guess from the nearest tree","Shut the whole city down first","Cut the pavement at random"],"answer":0,"explanation":"Records and locating reduce the chance of hitting other utilities and help find the correct valve."},
-  {"id":"d-wq-1","exams":["D1","D2"],"category":"Water Quality / Water Source","weight":2,"math":false,"prompt":"Coliform sampling in the distribution system is used mainly to:","choices":["Measure hardness","Indicate possible contamination or treatment/distribution problems","Set pump speed","Calculate tank paint area"],"answer":1,"explanation":"Coliform results are a contamination indicator. A positive sample triggers repeat sampling and the system's response rules."},
-  {"id":"d-wq-2","exams":["D1","D2"],"category":"Water Quality / Water Source","weight":2,"math":false,"prompt":"Turbidity is a measure of:","choices":["How cloudy the water is from suspended particles","Chlorine residual","Pipe diameter","Pump horsepower"],"answer":0,"explanation":"Turbidity describes cloudiness. High turbidity can shield microbes and signal treatment or main problems."},
-  {"id":"d-wq-3","exams":["D1","D2"],"category":"Water Quality / Water Source","weight":2,"math":false,"prompt":"A sudden taste-and-odor complaint after a main repair is most useful as:","choices":["A cue to check residual, flushing, and possible contamination","Proof that fluoride is too low","A reason to ignore the complaint","A pump efficiency test"],"answer":0,"explanation":"Customer complaints can flag water-quality changes. Check residual, recent work, and sampling needs."},
-  {"id":"d-wq-4","exams":["D2"],"category":"Water Quality / Water Source","weight":2,"math":false,"prompt":"Nitrification in a chloraminated system is more likely when:","choices":["Water age is long and residual is weak","The tank is freshly painted","The hydrant is painted yellow","The meter is new"],"answer":0,"explanation":"Long detention and low residual can let ammonia-oxidizing bacteria grow in chloraminated water."},
-  {"id":"t-src-1","exams":["T1","T2"],"category":"Source Water","weight":5,"math":false,"prompt":"A surface-water plant sees raw-water turbidity jump after a storm. What should operators watch most closely?","choices":["Whether treatment can still meet filtered-water goals","The office thermostat","Hydrant paint","The parking lot grade"],"answer":0,"explanation":"Storm turbidity can overwhelm treatment. Watch raw and finished turbidity and adjust processes as the plant procedures require."},
-  {"id":"t-src-2","exams":["T1","T2"],"category":"Source Water","weight":5,"math":false,"prompt":"Groundwater under the direct influence of surface water is treated more like surface water because:","choices":["It may carry surface organisms and turbidity after rain","It never needs disinfection","It has no minerals","It cannot be pumped"],"answer":0,"explanation":"GWUDI can pick up surface contamination, so treatment and monitoring are closer to surface-water rules."},
-  {"id":"t-src-3","exams":["T1","T2"],"category":"Source Water","weight":5,"math":false,"prompt":"An intake screen is clogged with debris. The first operational effect is usually:","choices":["Reduced raw-water flow to the plant","Higher fluoride residual","Lower tank elevation downtown","A failed coliform incubator"],"answer":0,"explanation":"A blocked intake limits the water the plant can take in and can damage pumps if ignored."},
-  {"id":"t-src-4","exams":["T2"],"category":"Source Water","weight":5,"math":false,"prompt":"Algae in a reservoir can cause operators to:","choices":["Watch taste, odor, filter run times, and toxin risks","Stop all chlorine residual checks","Remove the clearwell","Disable the lab balance"],"answer":0,"explanation":"Algae can plug filters, create taste and odor, and sometimes produce toxins that need extra attention."},
-  {"id":"t-src-5","exams":["T1","T2"],"category":"Source Water","weight":4,"math":false,"prompt":"Why sample raw water as well as finished water?","choices":["To see what the plant must treat and whether treatment is working","To replace distribution sampling","To measure pipe C-factor","To set hydrant color"],"answer":0,"explanation":"Raw-water results show the load on the plant. Finished-water results show whether treatment met the target."},
-  {"id":"t-proc-1","exams":["T1","T2"],"category":"Water Treatment Processes","weight":5,"math":false,"prompt":"Coagulation and flocculation are used to:","choices":["Make small particles clump so they can settle or filter out","Raise water temperature to boiling","Remove all dissolved oxygen","Replace disinfection"],"answer":0,"explanation":"Coagulant destabilizes particles. Gentle mixing builds floc that settling and filtration can remove."},
-  {"id":"t-proc-2","exams":["T1","T2"],"category":"Water Treatment Processes","weight":5,"math":true,"prompt":"A filter is 20 ft by 10 ft and flow is 1,000 gpm. What is the filtration rate in gpm/ft²?","choices":["2 gpm/ft²","5 gpm/ft²","10 gpm/ft²","20 gpm/ft²"],"answer":1,"explanation":"Area = 20 × 10 = 200 ft². Rate = 1,000 ÷ 200 = 5 gpm/ft²."},
-  {"id":"t-proc-3","exams":["T1","T2"],"category":"Water Treatment Processes","weight":5,"math":true,"prompt":"A clearwell holds 0.50 MG and plant flow is 2.0 MGD. Detention time is:","choices":["2 hours","6 hours","12 hours","24 hours"],"answer":1,"explanation":"DT = (0.50 ÷ 2.0) × 24 = 6 hours."},
-  {"id":"t-proc-4","exams":["T2"],"category":"Water Treatment Processes","weight":5,"math":false,"prompt":"If filter effluent turbidity rises suddenly, a sound first action is to:","choices":["Check the filter, coagulant feed, and whether that filter should stay in service","Increase fluoride only","Stop all residual testing","Open the raw-water bypass and ignore turbidity"],"answer":0,"explanation":"A turbidity spike can mean a filter or chemical-feed problem. Confirm the reading and follow the plant's filter-response procedure."},
-  {"id":"t-proc-5","exams":["T1","T2"],"category":"Water Treatment Processes","weight":4,"math":false,"prompt":"Disinfection is still required after filtration because:","choices":["Filtration does not reliably kill or inactivate every pathogen","Filters add chlorine automatically","Customers prefer unfiltered water","It raises hardness"],"answer":0,"explanation":"Filtration removes particles. Disinfection is the barrier that inactivates remaining pathogens and leaves a residual."},
-  {"id":"t-om-1","exams":["T1","T2"],"category":"Operation/Maintenance","weight":4,"math":false,"prompt":"A chemical feed pump loses prime. The likely result is:","choices":["The intended dose is not applied","Turbidity meters read in feet","The clearwell overflows with sand","Filters reverse themselves"],"answer":0,"explanation":"If the pump is not moving chemical, the dose falls. Confirm feed, then restore prime and verify residual or process results."},
-  {"id":"t-om-2","exams":["T1","T2"],"category":"Operation/Maintenance","weight":4,"math":false,"prompt":"Why keep a daily operating log?","choices":["It records flows, doses, tests, and unusual events for later review","It replaces laboratory work","It sets the water rate","It paints hydrants"],"answer":0,"explanation":"Logs show what the plant actually did and help explain later sample results or complaints."},
-  {"id":"t-om-3","exams":["T2"],"category":"Operation/Maintenance","weight":4,"math":false,"prompt":"A coagulant jar test is useful when:","choices":["Raw-water quality changes and the dose may need adjustment","The parking lot needs striping","A hydrant is being painted","The office printer jams"],"answer":0,"explanation":"Jar tests help find a workable coagulant dose after source-water changes."},
-  {"id":"t-om-4","exams":["T1","T2"],"category":"Operation/Maintenance","weight":4,"math":false,"prompt":"Lockout/tagout before pump repair is meant to:","choices":["Keep equipment from starting while someone is working on it","Increase chlorine residual","Calibrate a turbidimeter","Shorten filter runs"],"answer":0,"explanation":"Energy isolation protects people doing maintenance."},
-  {"id":"t-lab-1","exams":["T1","T2"],"category":"Laboratory Procedures","weight":3,"math":false,"prompt":"A chlorine residual sample should be tested:","choices":["Promptly, because residual can fade with time and sunlight","After sitting overnight in a warm truck","Only once a year","After adding extra chlorine to the bottle"],"answer":0,"explanation":"Chlorine residual is not stable for long. Analyze promptly with a reliable method."},
-  {"id":"t-lab-2","exams":["T1","T2"],"category":"Laboratory Procedures","weight":3,"math":false,"prompt":"Why calibrate a turbidimeter with standards?","choices":["To keep readings accurate against a known value","To raise plant flow","To disinfect sample bottles","To measure hardness"],"answer":0,"explanation":"Calibration checks that the instrument still matches known standards."},
-  {"id":"t-lab-3","exams":["T2"],"category":"Laboratory Procedures","weight":3,"math":false,"prompt":"A reagent is past its expiration date. The right action is to:","choices":["Replace it before using it for compliance or process control tests","Use it anyway if the color looks fine","Dilute it with tap water","Store it in sunlight"],"answer":0,"explanation":"Expired reagents can give false results. Replace them and document the change."},
-  {"id":"t-lab-4","exams":["T1","T2"],"category":"Laboratory Procedures","weight":3,"math":false,"prompt":"A blank sample is used to:","choices":["Check for contamination or instrument background","Increase filter rate","Set pump speed","Measure tank diameter"],"answer":0,"explanation":"Blanks help show whether the method or glassware is adding a false reading."},
-  {"id":"t-reg-1","exams":["T1","T2"],"category":"Regulations/Administrative Duties","weight":3,"math":false,"prompt":"The Grade 1 treatment exam fee listed on the 7/2026 SWRCB applications is:","choices":["$37","$62","$81","$125"],"answer":1,"explanation":"The official fee table lists $62 for a Grade 1 exam and $37 for a Grade 1 re-exam."},
-  {"id":"t-reg-2","exams":["T2"],"category":"Regulations/Administrative Duties","weight":3,"math":false,"prompt":"The Grade 2 exam fee listed on the 7/2026 SWRCB applications is:","choices":["$56","$62","$81","$162"],"answer":2,"explanation":"The official fee table lists $81 for a Grade 2 exam and $56 for a Grade 2 re-exam."},
-  {"id":"t-reg-3","exams":["T1","T2"],"category":"Regulations/Administrative Duties","weight":3,"math":false,"prompt":"T2 exam eligibility, besides a diploma or GED, requires:","choices":["One specialized course covering fundamentals of drinking water treatment","A valid T5 certificate","Four years as a D5 operator","A wastewater Grade V license only"],"answer":0,"explanation":"The official T2 table requires the diploma/GED and one specialized treatment course."},
-  {"id":"t-reg-4","exams":["T1","T2"],"category":"Regulations/Administrative Duties","weight":3,"math":false,"prompt":"If a required sample result fails a standard, operators should:","choices":["Follow the system's notice, repeat-sampling, and reporting procedures","Delete the result","Wait until the next annual report","Change the lab method until the number looks better"],"answer":0,"explanation":"Failed results have required response steps. Report and resample as the rules and the water system procedures require."},
-  {"id":"d-math-1","exams":["D1","D2","T1","T2"],"category":"Distribution System Design / Hydraulics","weight":3,"math":true,"prompt":"A rectangular basin is 10 ft long, 8 ft wide, and 6 ft deep. Volume in gallons is closest to:","choices":["480 gal","3,590 gal","7,480 gal","10,000 gal"],"answer":1,"explanation":"V = 10 × 8 × 6 = 480 ft³. Gallons = 480 × 7.48 = 3,590.4 gal."},
-  {"id":"d-math-2","exams":["D1","D2","T1","T2"],"category":"Disinfection","weight":3,"math":true,"prompt":"1 mg/L is treated as equal to:","choices":["1 ppm","1 psi","1 gpm","1 ft of head"],"answer":0,"explanation":"The SWRCB equivalents list 1 mg/L = 1 ppm."},
-  {"id":"t-math-1","exams":["T1","T2"],"category":"Water Treatment Processes","weight":3,"math":true,"prompt":"Flow is 1.547 ft³/sec. About how many MGD is that?","choices":["0.5 MGD","1.0 MGD","1.547 MGD","7.48 MGD"],"answer":1,"explanation":"The equivalents list 1 MGD = 1.547 ft³/sec, so 1.547 ft³/sec is about 1 MGD."},
-  {"id":"d-dis-8","exams":["D1","D2"],"category":"Disinfection","weight":3,"math":false,"prompt":"Chlorine residual minus the leftover after demand is best described as:","choices":["The remaining disinfectant after demand is satisfied","The pipe diameter","The pump horsepower","The fluoride dose"],"answer":0,"explanation":"Residual is what remains after demand is met. Demand = dose − residual."},
-  {"id":"d-eq-7","exams":["D1","D2"],"category":"Equipment Operation / Maintenance / Inspections","weight":3,"math":false,"prompt":"A pump is running but discharge pressure is near zero and the casing is hot. What is a likely problem?","choices":["The pump is not moving water, possibly from a closed valve or lost prime","The fluoride feeder is empty","The lab oven is off","The tank ladder is painted"],"answer":0,"explanation":"No discharge with a hot casing can mean dead-heading or lost prime. Stop and inspect before damage spreads."},
-  {"id":"t-src-6","exams":["T1","T2"],"category":"Source Water","weight":4,"math":false,"prompt":"A well sample shows a sudden rise in coliform. Operators should:","choices":["Treat the result as a possible contamination signal and follow well and notice procedures","Ignore it if the water looks clear","Increase only the fluoride dose","Stop chlorinating"],"answer":0,"explanation":"A new coliform hit at a well can mean a sanitary defect or contamination. Follow the required investigation and public-notice steps."},
-  {"id":"t-proc-6","exams":["T1","T2"],"category":"Water Treatment Processes","weight":4,"math":false,"prompt":"Sedimentation basins remove floc mainly by:","choices":["Giving particles time to settle in slower-moving water","Boiling the water","Adding only fluoride","Raising velocity as high as possible"],"answer":0,"explanation":"Settling works when velocity drops and detention time lets floc fall out before filtration."},
-  {"id":"d-reg-6","exams":["D1","D2"],"category":"Drinking Water Regulations / Management / Safety","weight":2,"math":false,"prompt":"This practice quiz is:","choices":["The official SWRCB exam","Unofficial practice written for study, not actual SWRCB exam questions","A substitute for the certification application","A job offer from a water district"],"answer":1,"explanation":"These are original unofficial practice questions. Official rules, applications, and exams come from the SWRCB."}
+  {
+    "id": "d-dis-1",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Disinfection",
+    "weight": 4,
+    "math": false,
+    "prompt": "A distribution operator finds the chlorine residual dropped after a long detention time in a storage tank. What is the most direct first check?",
+    "choices": [
+      "Confirm the residual with a calibrated field test and review recent dosage",
+      "Increase fluoride feed",
+      "Close all hydrants on the zone",
+      "Lower tank overflow elevation"
+    ],
+    "answer": 0,
+    "explanation": "Residual is a measured value. Confirm the test, then compare dosage, demand, and detention before changing other processes."
+  },
+  {
+    "id": "d-dis-2",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Disinfection",
+    "weight": 4,
+    "math": true,
+    "prompt": "Chlorine demand is 0.8 mg/L and the target residual is 0.4 mg/L. What dose should be applied?",
+    "choices": [
+      "0.4 mg/L",
+      "1.2 mg/L",
+      "0.8 mg/L",
+      "2.0 mg/L"
+    ],
+    "answer": 1,
+    "explanation": "Dose = demand + residual = 0.8 + 0.4 = 1.2 mg/L."
+  },
+  {
+    "id": "d-dis-3",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Disinfection",
+    "weight": 4,
+    "math": true,
+    "prompt": "Using lbs/day = MGD × 8.34 × mg/L, how many pounds of chlorine are needed for 2.0 MGD at 1.5 mg/L?",
+    "choices": [
+      "8.34 lb/day",
+      "16.68 lb/day",
+      "25.02 lb/day",
+      "30.00 lb/day"
+    ],
+    "answer": 2,
+    "explanation": "2.0 × 8.34 × 1.5 = 25.02 lb/day."
+  },
+  {
+    "id": "d-dis-4",
+    "exams": [
+      "D2"
+    ],
+    "category": "Disinfection",
+    "weight": 4,
+    "math": true,
+    "prompt": "A plant needs 25.02 lb/day of chlorine. If 12.5% hypochlorite is used, about how many pounds of hypochlorite are needed?",
+    "choices": [
+      "3.13 lb/day",
+      "25.02 lb/day",
+      "50.04 lb/day",
+      "200.16 lb/day"
+    ],
+    "answer": 3,
+    "explanation": "Divide by decimal strength: 25.02 ÷ 0.125 = 200.16 lb/day."
+  },
+  {
+    "id": "d-dis-5",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Disinfection",
+    "weight": 4,
+    "math": true,
+    "prompt": "A residual of 1.2 mg/L is held for 30 minutes. What is CT?",
+    "choices": [
+      "36 mg·min/L",
+      "12 mg·min/L",
+      "25.2 mg·min/L",
+      "41.2 mg·min/L"
+    ],
+    "answer": 0,
+    "explanation": "CT = C × T = 1.2 × 30 = 36 mg·min/L."
+  },
+  {
+    "id": "d-dis-6",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Disinfection",
+    "weight": 3,
+    "math": false,
+    "prompt": "Why is a free chlorine residual preferred in many distribution systems?",
+    "choices": [
+      "It raises pH to 10",
+      "It provides ongoing protection against contamination after treatment",
+      "It replaces the need for coliform sampling",
+      "It softens hard water"
+    ],
+    "answer": 1,
+    "explanation": "A residual is meant to remain in the pipes and storage so the water stays protected after it leaves the plant."
+  },
+  {
+    "id": "d-dis-7",
+    "exams": [
+      "D2"
+    ],
+    "category": "Disinfection",
+    "weight": 4,
+    "math": false,
+    "prompt": "Breakpoint chlorination is reached when:",
+    "choices": [
+      "The water turns cloudy",
+      "Fluoride residual equals chlorine residual",
+      "All chlorine demand has been met and a free residual begins to rise",
+      "Detention time falls below 5 minutes"
+    ],
+    "answer": 2,
+    "explanation": "After demand is satisfied, additional chlorine appears as free residual. That point is the breakpoint."
+  },
+  {
+    "id": "d-hyd-1",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Distribution System Design / Hydraulics",
+    "weight": 4,
+    "math": true,
+    "prompt": "A pipe has area 0.785 ft² and velocity 2.0 ft/sec. Using Q = A × V, what is flow?",
+    "choices": [
+      "0.393 ft³/sec",
+      "2.785 ft³/sec",
+      "7.48 ft³/sec",
+      "1.57 ft³/sec"
+    ],
+    "answer": 3,
+    "explanation": "Q = 0.785 × 2.0 = 1.57 ft³/sec."
+  },
+  {
+    "id": "d-hyd-2",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Distribution System Design / Hydraulics",
+    "weight": 4,
+    "math": true,
+    "prompt": "Using 0.433 psi per foot, what pressure is produced by 100 ft of water head?",
+    "choices": [
+      "43.3 psi",
+      "23.1 psi",
+      "62.4 psi",
+      "100 psi"
+    ],
+    "answer": 0,
+    "explanation": "PSI = Head × 0.433 = 100 × 0.433 = 43.3 psi. The official sheet rounds this factor to 0.43."
+  },
+  {
+    "id": "d-hyd-3",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Distribution System Design / Hydraulics",
+    "weight": 4,
+    "math": true,
+    "prompt": "A gauge reads 50 psi. Using 2.31 ft per psi, what is the equivalent head?",
+    "choices": [
+      "21.6 ft",
+      "115.5 ft",
+      "50 ft",
+      "231 ft"
+    ],
+    "answer": 1,
+    "explanation": "Head = psi × 2.31 = 50 × 2.31 = 115.5 ft."
+  },
+  {
+    "id": "d-hyd-4",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Distribution System Design / Hydraulics",
+    "weight": 4,
+    "math": true,
+    "prompt": "A tank holds 500,000 gallons and outflow is 50,000 gal/hr. What is detention time?",
+    "choices": [
+      "1 hour",
+      "5 hours",
+      "10 hours",
+      "24 hours"
+    ],
+    "answer": 2,
+    "explanation": "DT = Volume ÷ Flow = 500,000 ÷ 50,000 = 10 hours."
+  },
+  {
+    "id": "d-hyd-5",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Distribution System Design / Hydraulics",
+    "weight": 3,
+    "math": false,
+    "prompt": "Water hammer is most often caused by:",
+    "choices": [
+      "Slow valve closure",
+      "High chlorine residual",
+      "Low turbidity",
+      "Sudden change in flow velocity"
+    ],
+    "answer": 3,
+    "explanation": "A rapid start, stop, or valve movement changes velocity quickly and sends a pressure wave through the pipe."
+  },
+  {
+    "id": "d-hyd-6",
+    "exams": [
+      "D2"
+    ],
+    "category": "Distribution System Design / Hydraulics",
+    "weight": 4,
+    "math": true,
+    "prompt": "1 MGD is closest to which flow?",
+    "choices": [
+      "694 gpm",
+      "144 gpm",
+      "1,000 gpm",
+      "7.48 gpm"
+    ],
+    "answer": 0,
+    "explanation": "The SWRCB equivalents list 1 MGD = 694 gpm = 1.547 ft³/sec."
+  },
+  {
+    "id": "d-hyd-7",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Distribution System Design / Hydraulics",
+    "weight": 3,
+    "math": false,
+    "prompt": "In a gravity system, pressure at a service is mainly set by:",
+    "choices": [
+      "The color of the tank",
+      "The elevation difference between the water surface and the service",
+      "The brand of hydrant",
+      "The fluoride dose"
+    ],
+    "answer": 1,
+    "explanation": "Static pressure comes from head, the vertical distance between the free water surface and the point of use."
+  },
+  {
+    "id": "d-eq-1",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Equipment Operation / Maintenance / Inspections",
+    "weight": 4,
+    "math": false,
+    "prompt": "A centrifugal pump is noisy and flow has dropped. Which cause should be checked first?",
+    "choices": [
+      "High fluoride residual",
+      "A closed sample tap at the lab",
+      "Cavitation or a clogged suction",
+      "The tank paint color"
+    ],
+    "answer": 2,
+    "explanation": "Noise plus lost flow often points to suction problems, air, or cavitation. Inspect the suction side before changing unrelated processes."
+  },
+  {
+    "id": "d-eq-2",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Equipment Operation / Maintenance / Inspections",
+    "weight": 4,
+    "math": false,
+    "prompt": "Why should a hydrant be opened and closed slowly?",
+    "choices": [
+      "To raise chlorine residual",
+      "To calibrate the meter",
+      "To dry the valve box",
+      "To avoid water hammer and main damage"
+    ],
+    "answer": 3,
+    "explanation": "Fast hydrant operation can slam the system and damage mains, services, and the hydrant itself."
+  },
+  {
+    "id": "d-eq-3",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Equipment Operation / Maintenance / Inspections",
+    "weight": 4,
+    "math": false,
+    "prompt": "A valve box is full of dirt and the valve cannot be reached. What is the right maintenance action?",
+    "choices": [
+      "Clean the box and confirm the valve can be operated",
+      "Leave it until the next main break",
+      "Pour chlorine into the box",
+      "Pave over the box"
+    ],
+    "answer": 0,
+    "explanation": "Isolation valves must stay accessible and operable for shutdowns and emergencies."
+  },
+  {
+    "id": "d-eq-4",
+    "exams": [
+      "D2"
+    ],
+    "category": "Equipment Operation / Maintenance / Inspections",
+    "weight": 4,
+    "math": false,
+    "prompt": "A storage tank inspection finds a torn vent screen. Why does that matter?",
+    "choices": [
+      "It increases fluoride residual",
+      "It can let insects, birds, or debris enter the tank",
+      "It lowers pipe C-factor immediately",
+      "It stops the altitude valve"
+    ],
+    "answer": 1,
+    "explanation": "Vents and overflows need intact screens so the stored water stays protected."
+  },
+  {
+    "id": "d-eq-5",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Equipment Operation / Maintenance / Inspections",
+    "weight": 3,
+    "math": false,
+    "prompt": "Before entering a vault, the first safety step is to:",
+    "choices": [
+      "Start the nearby pump",
+      "Open every hydrant",
+      "Test the atmosphere and follow confined-space rules",
+      "Add extra chlorine"
+    ],
+    "answer": 2,
+    "explanation": "Vaults can hold hazardous atmospheres. Test and follow confined-space procedures before entry."
+  },
+  {
+    "id": "d-eq-6",
+    "exams": [
+      "D1"
+    ],
+    "category": "Equipment Operation / Maintenance / Inspections",
+    "weight": 4,
+    "math": false,
+    "prompt": "A meter reads zero while customers report water use. What should be checked?",
+    "choices": [
+      "The fluoride saturator",
+      "The lab incubator temperature",
+      "The tank logo",
+      "Whether the meter is stuck, bypassed, or valved off"
+    ],
+    "answer": 3,
+    "explanation": "A dead meter with live demand usually means the meter, register, or isolation valves need inspection."
+  },
+  {
+    "id": "d-reg-1",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Drinking Water Regulations / Management / Safety",
+    "weight": 3,
+    "math": false,
+    "prompt": "Passing a D1 exam by itself means the person is:",
+    "choices": [
+      "Eligible to apply for certification if other certification rules are met",
+      "Fully certified as a D1 operator",
+      "Allowed to skip coliform sampling",
+      "The chief operator of any system"
+    ],
+    "answer": 0,
+    "explanation": "The SWRCB treats exam passage and certification as separate steps. Certification still requires the official application."
+  },
+  {
+    "id": "d-reg-2",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Drinking Water Regulations / Management / Safety",
+    "weight": 3,
+    "math": false,
+    "prompt": "The minimum exam qualification listed for D1 is:",
+    "choices": [
+      "A valid D2 certificate",
+      "High school diploma or GED, or an accepted substitute",
+      "Five years as a T5 operator",
+      "A PE license"
+    ],
+    "answer": 1,
+    "explanation": "Official D1 exam qualifications start with a high school diploma or GED, with listed substitutes."
+  },
+  {
+    "id": "d-reg-3",
+    "exams": [
+      "D2"
+    ],
+    "category": "Drinking Water Regulations / Management / Safety",
+    "weight": 3,
+    "math": false,
+    "prompt": "Besides a diploma or GED, D2 exam eligibility also requires:",
+    "choices": [
+      "A valid D5 certificate",
+      "Four years of T5 experience",
+      "One specialized 36-hour course in water supply principles",
+      "A commercial pilot license"
+    ],
+    "answer": 2,
+    "explanation": "The official D2 exam table requires the diploma/GED and one specialized training course in water supply principles."
+  },
+  {
+    "id": "d-reg-4",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Drinking Water Regulations / Management / Safety",
+    "weight": 3,
+    "math": false,
+    "prompt": "A cross-connection is a concern because it can:",
+    "choices": [
+      "Increase tank paint life",
+      "Replace the need for residual",
+      "Lower static head to zero in every zone",
+      "Let non-potable water enter the drinking water system"
+    ],
+    "answer": 3,
+    "explanation": "Backflow through a cross-connection can contaminate potable water. Backflow prevention and surveys address that risk."
+  },
+  {
+    "id": "d-reg-5",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Drinking Water Regulations / Management / Safety",
+    "weight": 3,
+    "math": false,
+    "prompt": "If a main break may have contaminated a line, a common public-health step is to:",
+    "choices": [
+      "Isolate, repair, disinfect, flush, and follow the system's notice and sampling rules",
+      "Ignore sampling and restore full pressure immediately",
+      "Add fluoride only",
+      "Close the office"
+    ],
+    "answer": 0,
+    "explanation": "Contamination events follow isolation, repair, disinfection, flushing, and the required notices and samples."
+  },
+  {
+    "id": "d-main-1",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Water Mains and Piping",
+    "weight": 4,
+    "math": false,
+    "prompt": "New or repaired mains are typically disinfected and flushed before they are returned to service so that:",
+    "choices": [
+      "The C-factor becomes zero",
+      "The pipe can be bacteriologically cleared according to the utility's procedures",
+      "Customers receive unchlorinated water",
+      "The pipe diameter increases"
+    ],
+    "answer": 1,
+    "explanation": "Disinfection and flushing, followed by required sampling, protect water quality before the main goes back online."
+  },
+  {
+    "id": "d-main-2",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Water Mains and Piping",
+    "weight": 4,
+    "math": true,
+    "prompt": "A cylindrical tank is 20 ft in diameter and 16 ft deep. Using V = 0.785 × D² × H, what is the volume in cubic feet?",
+    "choices": [
+      "251.2 ft³",
+      "7,480 ft³",
+      "5,024 ft³",
+      "16,000 ft³"
+    ],
+    "answer": 2,
+    "explanation": "0.785 × 400 × 16 = 5,024 ft³."
+  },
+  {
+    "id": "d-main-3",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Water Mains and Piping",
+    "weight": 4,
+    "math": true,
+    "prompt": "How many gallons are in 10 cubic feet of water?",
+    "choices": [
+      "7.48 gal",
+      "10 gal",
+      "748 gal",
+      "74.8 gal"
+    ],
+    "answer": 3,
+    "explanation": "1 ft³ = 7.48 gal, so 10 × 7.48 = 74.8 gal."
+  },
+  {
+    "id": "d-main-4",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Water Mains and Piping",
+    "weight": 4,
+    "math": false,
+    "prompt": "Thrust blocks or restrained joints are used at bends and tees because:",
+    "choices": [
+      "Internal pressure creates unbalanced forces that can separate joints",
+      "They raise chlorine residual",
+      "They replace valves",
+      "They soften water"
+    ],
+    "answer": 0,
+    "explanation": "Pressure acting on fittings creates thrust. Restraint or blocking keeps the joint from moving."
+  },
+  {
+    "id": "d-main-5",
+    "exams": [
+      "D2"
+    ],
+    "category": "Water Mains and Piping",
+    "weight": 4,
+    "math": false,
+    "prompt": "Tuberculation inside an older iron main mainly reduces capacity by:",
+    "choices": [
+      "Increasing the C-factor",
+      "Reducing the inside diameter and raising friction",
+      "Removing all chlorine demand",
+      "Eliminating the need for flushing"
+    ],
+    "answer": 1,
+    "explanation": "Deposits roughen and narrow the pipe, which increases head loss and can shelter water-quality problems."
+  },
+  {
+    "id": "d-main-6",
+    "exams": [
+      "D1"
+    ],
+    "category": "Water Mains and Piping",
+    "weight": 4,
+    "math": false,
+    "prompt": "The safest way to locate a buried valve before excavation is to:",
+    "choices": [
+      "Guess from the nearest tree",
+      "Shut the whole city down first",
+      "Use maps, valve records, and locating tools, then pot-hole as required",
+      "Cut the pavement at random"
+    ],
+    "answer": 2,
+    "explanation": "Records and locating reduce the chance of hitting other utilities and help find the correct valve."
+  },
+  {
+    "id": "d-wq-1",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Water Quality / Water Source",
+    "weight": 2,
+    "math": false,
+    "prompt": "Coliform sampling in the distribution system is used mainly to:",
+    "choices": [
+      "Measure hardness",
+      "Set pump speed",
+      "Calculate tank paint area",
+      "Indicate possible contamination or treatment/distribution problems"
+    ],
+    "answer": 3,
+    "explanation": "Coliform results are a contamination indicator. A positive sample triggers repeat sampling and the system's response rules."
+  },
+  {
+    "id": "d-wq-2",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Water Quality / Water Source",
+    "weight": 2,
+    "math": false,
+    "prompt": "Turbidity is a measure of:",
+    "choices": [
+      "How cloudy the water is from suspended particles",
+      "Chlorine residual",
+      "Pipe diameter",
+      "Pump horsepower"
+    ],
+    "answer": 0,
+    "explanation": "Turbidity describes cloudiness. High turbidity can shield microbes and signal treatment or main problems."
+  },
+  {
+    "id": "d-wq-3",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Water Quality / Water Source",
+    "weight": 2,
+    "math": false,
+    "prompt": "A sudden taste-and-odor complaint after a main repair is most useful as:",
+    "choices": [
+      "Proof that fluoride is too low",
+      "A cue to check residual, flushing, and possible contamination",
+      "A reason to ignore the complaint",
+      "A pump efficiency test"
+    ],
+    "answer": 1,
+    "explanation": "Customer complaints can flag water-quality changes. Check residual, recent work, and sampling needs."
+  },
+  {
+    "id": "d-wq-4",
+    "exams": [
+      "D2"
+    ],
+    "category": "Water Quality / Water Source",
+    "weight": 2,
+    "math": false,
+    "prompt": "Nitrification in a chloraminated system is more likely when:",
+    "choices": [
+      "The tank is freshly painted",
+      "The hydrant is painted yellow",
+      "Water age is long and residual is weak",
+      "The meter is new"
+    ],
+    "answer": 2,
+    "explanation": "Long detention and low residual can let ammonia-oxidizing bacteria grow in chloraminated water."
+  },
+  {
+    "id": "t-src-1",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Source Water",
+    "weight": 5,
+    "math": false,
+    "prompt": "A surface-water plant sees raw-water turbidity jump after a storm. What should operators watch most closely?",
+    "choices": [
+      "The office thermostat",
+      "Hydrant paint",
+      "The parking lot grade",
+      "Whether treatment can still meet filtered-water goals"
+    ],
+    "answer": 3,
+    "explanation": "Storm turbidity can overwhelm treatment. Watch raw and finished turbidity and adjust processes as the plant procedures require."
+  },
+  {
+    "id": "t-src-2",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Source Water",
+    "weight": 5,
+    "math": false,
+    "prompt": "Groundwater under the direct influence of surface water is treated more like surface water because:",
+    "choices": [
+      "It may carry surface organisms and turbidity after rain",
+      "It never needs disinfection",
+      "It has no minerals",
+      "It cannot be pumped"
+    ],
+    "answer": 0,
+    "explanation": "GWUDI can pick up surface contamination, so treatment and monitoring are closer to surface-water rules."
+  },
+  {
+    "id": "t-src-3",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Source Water",
+    "weight": 5,
+    "math": false,
+    "prompt": "An intake screen is clogged with debris. The first operational effect is usually:",
+    "choices": [
+      "Higher fluoride residual",
+      "Reduced raw-water flow to the plant",
+      "Lower tank elevation downtown",
+      "A failed coliform incubator"
+    ],
+    "answer": 1,
+    "explanation": "A blocked intake limits the water the plant can take in and can damage pumps if ignored."
+  },
+  {
+    "id": "t-src-4",
+    "exams": [
+      "T2"
+    ],
+    "category": "Source Water",
+    "weight": 5,
+    "math": false,
+    "prompt": "Algae in a reservoir can cause operators to:",
+    "choices": [
+      "Stop all chlorine residual checks",
+      "Remove the clearwell",
+      "Watch taste, odor, filter run times, and toxin risks",
+      "Disable the lab balance"
+    ],
+    "answer": 2,
+    "explanation": "Algae can plug filters, create taste and odor, and sometimes produce toxins that need extra attention."
+  },
+  {
+    "id": "t-src-5",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Source Water",
+    "weight": 4,
+    "math": false,
+    "prompt": "Why sample raw water as well as finished water?",
+    "choices": [
+      "To replace distribution sampling",
+      "To measure pipe C-factor",
+      "To set hydrant color",
+      "To see what the plant must treat and whether treatment is working"
+    ],
+    "answer": 3,
+    "explanation": "Raw-water results show the load on the plant. Finished-water results show whether treatment met the target."
+  },
+  {
+    "id": "t-proc-1",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Water Treatment Processes",
+    "weight": 5,
+    "math": false,
+    "prompt": "Coagulation and flocculation are used to:",
+    "choices": [
+      "Make small particles clump so they can settle or filter out",
+      "Raise water temperature to boiling",
+      "Remove all dissolved oxygen",
+      "Replace disinfection"
+    ],
+    "answer": 0,
+    "explanation": "Coagulant destabilizes particles. Gentle mixing builds floc that settling and filtration can remove."
+  },
+  {
+    "id": "t-proc-2",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Water Treatment Processes",
+    "weight": 5,
+    "math": true,
+    "prompt": "A filter is 20 ft by 10 ft and flow is 1,000 gpm. What is the filtration rate in gpm/ft²?",
+    "choices": [
+      "2 gpm/ft²",
+      "5 gpm/ft²",
+      "10 gpm/ft²",
+      "20 gpm/ft²"
+    ],
+    "answer": 1,
+    "explanation": "Area = 20 × 10 = 200 ft². Rate = 1,000 ÷ 200 = 5 gpm/ft²."
+  },
+  {
+    "id": "t-proc-3",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Water Treatment Processes",
+    "weight": 5,
+    "math": true,
+    "prompt": "A clearwell holds 0.50 MG and plant flow is 2.0 MGD. Detention time is:",
+    "choices": [
+      "2 hours",
+      "12 hours",
+      "6 hours",
+      "24 hours"
+    ],
+    "answer": 2,
+    "explanation": "DT = (0.50 ÷ 2.0) × 24 = 6 hours."
+  },
+  {
+    "id": "t-proc-4",
+    "exams": [
+      "T2"
+    ],
+    "category": "Water Treatment Processes",
+    "weight": 5,
+    "math": false,
+    "prompt": "If filter effluent turbidity rises suddenly, a sound first action is to:",
+    "choices": [
+      "Increase fluoride only",
+      "Stop all residual testing",
+      "Open the raw-water bypass and ignore turbidity",
+      "Check the filter, coagulant feed, and whether that filter should stay in service"
+    ],
+    "answer": 3,
+    "explanation": "A turbidity spike can mean a filter or chemical-feed problem. Confirm the reading and follow the plant's filter-response procedure."
+  },
+  {
+    "id": "t-proc-5",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Water Treatment Processes",
+    "weight": 4,
+    "math": false,
+    "prompt": "Disinfection is still required after filtration because:",
+    "choices": [
+      "Filtration does not reliably kill or inactivate every pathogen",
+      "Filters add chlorine automatically",
+      "Customers prefer unfiltered water",
+      "It raises hardness"
+    ],
+    "answer": 0,
+    "explanation": "Filtration removes particles. Disinfection is the barrier that inactivates remaining pathogens and leaves a residual."
+  },
+  {
+    "id": "t-om-1",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Operation/Maintenance",
+    "weight": 4,
+    "math": false,
+    "prompt": "A chemical feed pump loses prime. The likely result is:",
+    "choices": [
+      "Turbidity meters read in feet",
+      "The intended dose is not applied",
+      "The clearwell overflows with sand",
+      "Filters reverse themselves"
+    ],
+    "answer": 1,
+    "explanation": "If the pump is not moving chemical, the dose falls. Confirm feed, then restore prime and verify residual or process results."
+  },
+  {
+    "id": "t-om-2",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Operation/Maintenance",
+    "weight": 4,
+    "math": false,
+    "prompt": "Why keep a daily operating log?",
+    "choices": [
+      "It replaces laboratory work",
+      "It sets the water rate",
+      "It records flows, doses, tests, and unusual events for later review",
+      "It paints hydrants"
+    ],
+    "answer": 2,
+    "explanation": "Logs show what the plant actually did and help explain later sample results or complaints."
+  },
+  {
+    "id": "t-om-3",
+    "exams": [
+      "T2"
+    ],
+    "category": "Operation/Maintenance",
+    "weight": 4,
+    "math": false,
+    "prompt": "A coagulant jar test is useful when:",
+    "choices": [
+      "The parking lot needs striping",
+      "A hydrant is being painted",
+      "The office printer jams",
+      "Raw-water quality changes and the dose may need adjustment"
+    ],
+    "answer": 3,
+    "explanation": "Jar tests help find a workable coagulant dose after source-water changes."
+  },
+  {
+    "id": "t-om-4",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Operation/Maintenance",
+    "weight": 4,
+    "math": false,
+    "prompt": "Lockout/tagout before pump repair is meant to:",
+    "choices": [
+      "Keep equipment from starting while someone is working on it",
+      "Increase chlorine residual",
+      "Calibrate a turbidimeter",
+      "Shorten filter runs"
+    ],
+    "answer": 0,
+    "explanation": "Energy isolation protects people doing maintenance."
+  },
+  {
+    "id": "t-lab-1",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Laboratory Procedures",
+    "weight": 3,
+    "math": false,
+    "prompt": "A chlorine residual sample should be tested:",
+    "choices": [
+      "After sitting overnight in a warm truck",
+      "Promptly, because residual can fade with time and sunlight",
+      "Only once a year",
+      "After adding extra chlorine to the bottle"
+    ],
+    "answer": 1,
+    "explanation": "Chlorine residual is not stable for long. Analyze promptly with a reliable method."
+  },
+  {
+    "id": "t-lab-2",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Laboratory Procedures",
+    "weight": 3,
+    "math": false,
+    "prompt": "Why calibrate a turbidimeter with standards?",
+    "choices": [
+      "To raise plant flow",
+      "To disinfect sample bottles",
+      "To keep readings accurate against a known value",
+      "To measure hardness"
+    ],
+    "answer": 2,
+    "explanation": "Calibration checks that the instrument still matches known standards."
+  },
+  {
+    "id": "t-lab-3",
+    "exams": [
+      "T2"
+    ],
+    "category": "Laboratory Procedures",
+    "weight": 3,
+    "math": false,
+    "prompt": "A reagent is past its expiration date. The right action is to:",
+    "choices": [
+      "Use it anyway if the color looks fine",
+      "Dilute it with tap water",
+      "Store it in sunlight",
+      "Replace it before using it for compliance or process control tests"
+    ],
+    "answer": 3,
+    "explanation": "Expired reagents can give false results. Replace them and document the change."
+  },
+  {
+    "id": "t-lab-4",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Laboratory Procedures",
+    "weight": 3,
+    "math": false,
+    "prompt": "A blank sample is used to:",
+    "choices": [
+      "Check for contamination or instrument background",
+      "Increase filter rate",
+      "Set pump speed",
+      "Measure tank diameter"
+    ],
+    "answer": 0,
+    "explanation": "Blanks help show whether the method or glassware is adding a false reading."
+  },
+  {
+    "id": "t-reg-1",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Regulations/Administrative Duties",
+    "weight": 3,
+    "math": false,
+    "prompt": "The Grade 1 treatment exam fee listed on the 7/2026 SWRCB applications is:",
+    "choices": [
+      "$37",
+      "$62",
+      "$81",
+      "$125"
+    ],
+    "answer": 1,
+    "explanation": "The official fee table lists $62 for a Grade 1 exam and $37 for a Grade 1 re-exam."
+  },
+  {
+    "id": "t-reg-2",
+    "exams": [
+      "T2"
+    ],
+    "category": "Regulations/Administrative Duties",
+    "weight": 3,
+    "math": false,
+    "prompt": "The Grade 2 exam fee listed on the 7/2026 SWRCB applications is:",
+    "choices": [
+      "$56",
+      "$62",
+      "$81",
+      "$162"
+    ],
+    "answer": 2,
+    "explanation": "The official fee table lists $81 for a Grade 2 exam and $56 for a Grade 2 re-exam."
+  },
+  {
+    "id": "t-reg-3",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Regulations/Administrative Duties",
+    "weight": 3,
+    "math": false,
+    "prompt": "T2 exam eligibility, besides a diploma or GED, requires:",
+    "choices": [
+      "A valid T5 certificate",
+      "Four years as a D5 operator",
+      "A wastewater Grade V license only",
+      "One specialized course covering fundamentals of drinking water treatment"
+    ],
+    "answer": 3,
+    "explanation": "The official T2 table requires the diploma/GED and one specialized treatment course."
+  },
+  {
+    "id": "t-reg-4",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Regulations/Administrative Duties",
+    "weight": 3,
+    "math": false,
+    "prompt": "If a required sample result fails a standard, operators should:",
+    "choices": [
+      "Follow the system's notice, repeat-sampling, and reporting procedures",
+      "Delete the result",
+      "Wait until the next annual report",
+      "Change the lab method until the number looks better"
+    ],
+    "answer": 0,
+    "explanation": "Failed results have required response steps. Report and resample as the rules and the water system procedures require."
+  },
+  {
+    "id": "d-math-1",
+    "exams": [
+      "D1",
+      "D2",
+      "T1",
+      "T2"
+    ],
+    "category": "Distribution System Design / Hydraulics",
+    "weight": 3,
+    "math": true,
+    "prompt": "A rectangular basin is 10 ft long, 8 ft wide, and 6 ft deep. Volume in gallons is closest to:",
+    "choices": [
+      "480 gal",
+      "3,590 gal",
+      "7,480 gal",
+      "10,000 gal"
+    ],
+    "answer": 1,
+    "explanation": "V = 10 × 8 × 6 = 480 ft³. Gallons = 480 × 7.48 = 3,590.4 gal."
+  },
+  {
+    "id": "d-math-2",
+    "exams": [
+      "D1",
+      "D2",
+      "T1",
+      "T2"
+    ],
+    "category": "Disinfection",
+    "weight": 3,
+    "math": true,
+    "prompt": "1 mg/L is treated as equal to:",
+    "choices": [
+      "1 psi",
+      "1 gpm",
+      "1 ppm",
+      "1 ft of head"
+    ],
+    "answer": 2,
+    "explanation": "The SWRCB equivalents list 1 mg/L = 1 ppm."
+  },
+  {
+    "id": "t-math-1",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Water Treatment Processes",
+    "weight": 3,
+    "math": true,
+    "prompt": "Flow is 1.547 ft³/sec. About how many MGD is that?",
+    "choices": [
+      "0.5 MGD",
+      "1.547 MGD",
+      "7.48 MGD",
+      "1.0 MGD"
+    ],
+    "answer": 3,
+    "explanation": "The equivalents list 1 MGD = 1.547 ft³/sec, so 1.547 ft³/sec is about 1 MGD."
+  },
+  {
+    "id": "d-dis-8",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Disinfection",
+    "weight": 3,
+    "math": false,
+    "prompt": "Chlorine residual minus the leftover after demand is best described as:",
+    "choices": [
+      "The remaining disinfectant after demand is satisfied",
+      "The pipe diameter",
+      "The pump horsepower",
+      "The fluoride dose"
+    ],
+    "answer": 0,
+    "explanation": "Residual is what remains after demand is met. Demand = dose − residual."
+  },
+  {
+    "id": "d-eq-7",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Equipment Operation / Maintenance / Inspections",
+    "weight": 3,
+    "math": false,
+    "prompt": "A pump is running but discharge pressure is near zero and the casing is hot. What is a likely problem?",
+    "choices": [
+      "The fluoride feeder is empty",
+      "The pump is not moving water, possibly from a closed valve or lost prime",
+      "The lab oven is off",
+      "The tank ladder is painted"
+    ],
+    "answer": 1,
+    "explanation": "No discharge with a hot casing can mean dead-heading or lost prime. Stop and inspect before damage spreads."
+  },
+  {
+    "id": "t-src-6",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Source Water",
+    "weight": 4,
+    "math": false,
+    "prompt": "A well sample shows a sudden rise in coliform. Operators should:",
+    "choices": [
+      "Ignore it if the water looks clear",
+      "Increase only the fluoride dose",
+      "Treat the result as a possible contamination signal and follow well and notice procedures",
+      "Stop chlorinating"
+    ],
+    "answer": 2,
+    "explanation": "A new coliform hit at a well can mean a sanitary defect or contamination. Follow the required investigation and public-notice steps."
+  },
+  {
+    "id": "t-proc-6",
+    "exams": [
+      "T1",
+      "T2"
+    ],
+    "category": "Water Treatment Processes",
+    "weight": 4,
+    "math": false,
+    "prompt": "Sedimentation basins remove floc mainly by:",
+    "choices": [
+      "Boiling the water",
+      "Adding only fluoride",
+      "Raising velocity as high as possible",
+      "Giving particles time to settle in slower-moving water"
+    ],
+    "answer": 3,
+    "explanation": "Settling works when velocity drops and detention time lets floc fall out before filtration."
+  },
+  {
+    "id": "d-reg-6",
+    "exams": [
+      "D1",
+      "D2"
+    ],
+    "category": "Drinking Water Regulations / Management / Safety",
+    "weight": 2,
+    "math": false,
+    "prompt": "This practice quiz is:",
+    "choices": [
+      "Unofficial practice written for study, not actual SWRCB exam questions",
+      "The official SWRCB exam",
+      "A substitute for the certification application",
+      "A job offer from a water district"
+    ],
+    "answer": 0,
+    "explanation": "These are original unofficial practice questions. Official rules, applications, and exams come from the SWRCB."
+  }
 ]
